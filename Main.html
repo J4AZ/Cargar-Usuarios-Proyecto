@@ -22,6 +22,21 @@
     <hr>
     <h3>Posts del Usuario</h3>
     <div id="informacion"></div>
+    <template id="formComentarioTemplate">
+        <form class="mb-3">
+            <h6>Agregar un nuevo comentario</h6>
+            <div class="mb-2">
+                <label class="form-label" for="nombre">Nombre</label>
+                <input required class="form-control" id="nombre" name="name" type="text" placeholder="Tu nombre">
+            </div>
+            <div class="mb-2">
+                <label class="form-label" for="body">Comentario</label>
+                <textarea required class="form-control" id="body" name="body" rows="2" placeholder="Escribe tu comentario"></textarea>
+            </div>
+            <button type="submit" class="btn btn-sm btn-primary">Enviar comentario</button>
+            <div class="mt-2" id="mensaje" style="font-size: 0.85rem;"></div>
+        </form>
+    </template>
 
     <script src="app.js"></script>
 </body>
